@@ -1,23 +1,35 @@
 # vr-jump
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A simple VR demo that allows you to jump in a 3D environment.
+Primitive 3D
 
-## Demo
-https://code4fukui.github.io/vr-jump/
+**Live demo**: https://code4fukui.github.io/vr-jump/
 
 ## Features
-- Jump in a 3D virtual environment using keyboard space bar or VR controllers
-- Responsive design that works on both desktop and mobile devices
-- Uses Three.js and Web XR API for rendering and VR support
 
-## Requirements
-- Web browser with WebGL and WebXR support
+- 3d visualization
+- Canvas-based rendering
+- 3D rendering with Three.js
 
-## Usage
-1. Open the demo site in a compatible web browser.
-2. If using a VR headset, click the "Enter VR" button to enter the VR mode.
-3. Use the keyboard space bar or VR controllers to jump in the 3D environment.
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`three@0.136.0`](https://cdn.skypack.dev/three@0.136.0)
+- [`OrbitControls.js`](https://cdn.skypack.dev/three@0.136.0/examples/jsm/controls/OrbitControls.js)
+- [`makeMeshSkyGround.js`](https://code4fukui.github.io/primitive3d/makeMeshSkyGround.js)
+- [`createWebXRButton.js`](https://code4fukui.github.io/primitive3d/createWebXRButton.js)
+- [`fetchJSON.js`](https://js.sabae.cc/fetchJSON.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-jump/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
